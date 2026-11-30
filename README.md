@@ -3,6 +3,8 @@
 
 A small root module that restores **Double Tap to Wake (DT2W)** on the OnePlus 8T (Specify on crDroid 12.11 and few releases before) by enabling the touchpanel DT2W interface during boot.
 
+> **MMRL:** Please use [MMRL v34016](https://github.com/MMRLApp/MMRL/releases/tag/v34016) with [ZAMR](https://github.com/zelect0r/zamr) (MMRL base URL: https://zelect0r.github.io/zamr/). Other MMRL versions are currently broken.
+
 ## How it works
 
 The module waits for the touchpanel proc interface to become available:
